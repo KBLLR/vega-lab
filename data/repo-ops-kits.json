@@ -738,7 +738,7 @@
   },
   {
     "nwo": "KBLLR/audio-lab",
-    "generatedAt": "2026-11-26T03:23:54.000Z",
+    "generatedAt": "2026-12-01T03:20:17.000Z",
     "target": "mlx",
     "artifacts": [
       {
@@ -1237,14 +1237,14 @@
   },
   {
     "nwo": "KBLLR/Avatars-Lab",
-    "generatedAt": "2026-11-29T17:43:44.000Z",
+    "generatedAt": "2026-12-01T10:53:57.000Z",
     "target": "mlx",
     "artifacts": [
       {
         "kind": "readme",
         "title": "Avatars-Lab README Draft",
         "suggestedPath": "README.md",
-        "body": "# Avatars-Lab\n\nAvatars-Lab needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: house\n- Capabilities: frontend-ui\n- House skills: repo-discovery, repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: npm, npm-lock\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- npm run typecheck\n- npm run test:modernization\n- npm run test:launcher\n- npm run test:gemma\n- npm run test:openresponses\n- npm run test:cases\n- npm run test:performance\n- npm run test:browser\n- npm run test:contract\n- npm run test:bridge\n- npm run test:headaudio\n- npm run test:e2e\n- npm run prebuild\n- npm run build\n\n## Evidence\n- Repository: KBLLR/Avatars-Lab\n- Adoption kind: house\n- Capabilities: frontend-ui\n- House skills: repo-discovery, repo-adoption, mine-execution\n- Finding: No workflow or deployment config detected in synced key files.\n- Risk: Deployment readiness is unclear.",
+        "body": "# Avatars-Lab\n\nAvatars-Lab needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: house\n- Capabilities: frontend-ui\n- House skills: repo-discovery, repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: npm, npm-lock\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- npm run typecheck\n- npm run test:modernization\n- npm run test:launcher\n- npm run test:gemma\n- npm run test:speech-stage\n- npm run test:openresponses\n- npm run test:cases\n- npm run test:performance\n- npm run test:browser\n- npm run test:contract\n- npm run test:bridge\n- npm run test:headaudio\n- npm run test:e2e\n- npm run prebuild\n- npm run build\n\n## Evidence\n- Repository: KBLLR/Avatars-Lab\n- Adoption kind: house\n- Capabilities: frontend-ui\n- House skills: repo-discovery, repo-adoption, mine-execution\n- Finding: No workflow or deployment config detected in synced key files.\n- Risk: Deployment readiness is unclear.",
         "evidence": [
           "Repository: KBLLR/Avatars-Lab",
           "Adoption kind: house",
@@ -1258,7 +1258,7 @@
         "kind": "agents",
         "title": "Avatars-Lab AGENTS Draft",
         "suggestedPath": "AGENTS.md",
-        "body": "# Avatars-Lab Agents\n\n## Product Truth\n- Repository: KBLLR/Avatars-Lab\n- Vega Lab classification: house\n- Active mission target: Local MLX\n\n## Operating Rules\n- Review license status before adoption or redistribution work.\n- Prioritize README, maintenance, and execution readiness before broader ecosystem integration.\n\n## Commands\n- npm run typecheck\n- npm run test:modernization\n- npm run test:launcher\n- npm run test:gemma\n- npm run test:openresponses\n- npm run test:cases\n- npm run test:performance\n- npm run test:browser\n- npm run test:contract\n- npm run test:bridge\n- npm run test:headaudio\n- npm run test:e2e\n- npm run prebuild\n- npm run build\n\n## Agent Boundaries\n- Do not mutate deployment, secrets, or release configuration without explicit approval.\n- Prefer draft plans and reviewable diffs over broad automation.\n- Preserve existing product direction; use Vega Lab evidence before adding new abstractions.",
+        "body": "# Avatars-Lab Agents\n\n## Product Truth\n- Repository: KBLLR/Avatars-Lab\n- Vega Lab classification: house\n- Active mission target: Local MLX\n\n## Operating Rules\n- Review license status before adoption or redistribution work.\n- Prioritize README, maintenance, and execution readiness before broader ecosystem integration.\n\n## Commands\n- npm run typecheck\n- npm run test:modernization\n- npm run test:launcher\n- npm run test:gemma\n- npm run test:speech-stage\n- npm run test:openresponses\n- npm run test:cases\n- npm run test:performance\n- npm run test:browser\n- npm run test:contract\n- npm run test:bridge\n- npm run test:headaudio\n- npm run test:e2e\n- npm run prebuild\n- npm run build\n\n## Agent Boundaries\n- Do not mutate deployment, secrets, or release configuration without explicit approval.\n- Prefer draft plans and reviewable diffs over broad automation.\n- Preserve existing product direction; use Vega Lab evidence before adding new abstractions.",
         "evidence": [
           "Repository: KBLLR/Avatars-Lab",
           "Adoption kind: house",
@@ -1304,7 +1304,7 @@
         "kind": "testing",
         "title": "Avatars-Lab Test Plan",
         "suggestedPath": "docs/test-plan.md",
-        "body": "# Test Plan: KBLLR/Avatars-Lab\n\n## Available Commands\n- npm run typecheck\n- npm run test:modernization\n- npm run test:launcher\n- npm run test:gemma\n- npm run test:openresponses\n- npm run test:cases\n- npm run test:performance\n- npm run test:browser\n- npm run test:contract\n- npm run test:bridge\n- npm run test:headaudio\n- npm run test:e2e\n- npm run prebuild\n- npm run build\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/Avatars-Lab\n- Adoption kind: house\n- Capabilities: frontend-ui\n- House skills: repo-discovery, repo-adoption, mine-execution\n- Finding: No workflow or deployment config detected in synced key files.\n- Risk: Deployment readiness is unclear.\n- Action item: Clarify deployment readiness for Avatars-Lab\n- Action item: Define verification for Avatars-Lab",
+        "body": "# Test Plan: KBLLR/Avatars-Lab\n\n## Available Commands\n- npm run typecheck\n- npm run test:modernization\n- npm run test:launcher\n- npm run test:gemma\n- npm run test:speech-stage\n- npm run test:openresponses\n- npm run test:cases\n- npm run test:performance\n- npm run test:browser\n- npm run test:contract\n- npm run test:bridge\n- npm run test:headaudio\n- npm run test:e2e\n- npm run prebuild\n- npm run build\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/Avatars-Lab\n- Adoption kind: house\n- Capabilities: frontend-ui\n- House skills: repo-discovery, repo-adoption, mine-execution\n- Finding: No workflow or deployment config detected in synced key files.\n- Risk: Deployment readiness is unclear.\n- Action item: Clarify deployment readiness for Avatars-Lab\n- Action item: Define verification for Avatars-Lab",
         "evidence": [
           "Repository: KBLLR/Avatars-Lab",
           "Adoption kind: house",
@@ -2576,7 +2576,7 @@
   },
   {
     "nwo": "KBLLR/core-x",
-    "generatedAt": "2026-11-29T11:42:19.000Z",
+    "generatedAt": "2026-12-01T10:50:14.000Z",
     "target": "mlx",
     "artifacts": [
       {
@@ -6433,94 +6433,94 @@
         "kind": "readme",
         "title": "htdi-agentic-lab README Draft",
         "suggestedPath": "README.md",
-        "body": "# htdi-agentic-lab\n\nhtdi-agentic-lab needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: npm, npm-lock\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- npm run dashboard:lint\n- npm run dashboard:build\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Risk: New contributors and agents lack a clear entrypoint.",
+        "body": "# htdi-agentic-lab\n\nhtdi-agentic-lab needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: npm, npm-lock\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- npm run dashboard:lint\n- npm run dashboard:build\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: Repository appears stale based on last activity.",
         "evidence": [
           "Repository: KBLLR/htdi-agentic-lab",
           "Adoption kind: tool",
           "Capabilities: agent-workflows",
           "House skills: skill-extraction, repo-adoption, mine-execution",
           "Finding: README missing from the synced repository snapshot.",
-          "Risk: New contributors and agents lack a clear entrypoint."
+          "Finding: Repository appears stale based on last activity."
         ]
       },
       {
         "kind": "agents",
         "title": "htdi-agentic-lab AGENTS Draft",
         "suggestedPath": "AGENTS.md",
-        "body": "# htdi-agentic-lab Agents\n\n## Product Truth\n- Repository: KBLLR/htdi-agentic-lab\n- Vega Lab classification: tool\n- Active mission target: Local MLX\n\n## Operating Rules\n- Prefer wrapping the repo behind a narrow interface instead of spreading its assumptions across the house.\n- Review license status before adoption or redistribution work.\n- Prioritize README, maintenance, and execution readiness before broader ecosystem integration.\n\n## Commands\n- npm run dashboard:lint\n- npm run dashboard:build\n\n## Agent Boundaries\n- Do not mutate deployment, secrets, or release configuration without explicit approval.\n- Prefer draft plans and reviewable diffs over broad automation.\n- Preserve existing product direction; use Vega Lab evidence before adding new abstractions.",
+        "body": "# htdi-agentic-lab Agents\n\n## Product Truth\n- Repository: KBLLR/htdi-agentic-lab\n- Vega Lab classification: tool\n- Active mission target: Local MLX\n\n## Operating Rules\n- Prefer wrapping the repo behind a narrow interface instead of spreading its assumptions across the house.\n- Review license status before adoption or redistribution work.\n- Validate maintenance risk and current ecosystem fit before committing to adoption.\n- Prioritize README, maintenance, and execution readiness before broader ecosystem integration.\n\n## Commands\n- npm run dashboard:lint\n- npm run dashboard:build\n\n## Agent Boundaries\n- Do not mutate deployment, secrets, or release configuration without explicit approval.\n- Prefer draft plans and reviewable diffs over broad automation.\n- Preserve existing product direction; use Vega Lab evidence before adding new abstractions.",
         "evidence": [
           "Repository: KBLLR/htdi-agentic-lab",
           "Adoption kind: tool",
           "Capabilities: agent-workflows",
           "House skills: skill-extraction, repo-adoption, mine-execution",
           "Finding: README missing from the synced repository snapshot.",
-          "Risk: New contributors and agents lack a clear entrypoint."
+          "Finding: Repository appears stale based on last activity."
         ]
       },
       {
         "kind": "maintenance",
         "title": "htdi-agentic-lab Maintenance Plan",
         "suggestedPath": "docs/maintenance-plan.md",
-        "body": "# Maintenance Plan: KBLLR/htdi-agentic-lab\n\n## Current Signals\n- Health flag: missing-readme\n- Health flag: private\n- README missing from the synced repository snapshot.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: write-readme\n- Vega Lab action: house-integration\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Health flag: missing-readme\n- Health flag: private",
+        "body": "# Maintenance Plan: KBLLR/htdi-agentic-lab\n\n## Current Signals\n- Health flag: missing-readme\n- Health flag: stale\n- Health flag: private\n- README missing from the synced repository snapshot.\n- Repository appears stale based on last activity.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: write-readme\n- Vega Lab action: maintenance-plan\n- Vega Lab action: house-integration\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: Repository appears stale based on last activity.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
         "evidence": [
           "Repository: KBLLR/htdi-agentic-lab",
           "Adoption kind: tool",
           "Capabilities: agent-workflows",
           "House skills: skill-extraction, repo-adoption, mine-execution",
           "Finding: README missing from the synced repository snapshot.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: New contributors and agents lack a clear entrypoint.",
-          "Health flag: missing-readme",
-          "Health flag: private"
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
         ]
       },
       {
         "kind": "deployment",
         "title": "htdi-agentic-lab Deployment Plan",
         "suggestedPath": "docs/deployment-plan.md",
-        "body": "# Deployment Plan: KBLLR/htdi-agentic-lab\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Health flag: missing-readme\n- Health flag: private",
+        "body": "# Deployment Plan: KBLLR/htdi-agentic-lab\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: Repository appears stale based on last activity.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
         "evidence": [
           "Repository: KBLLR/htdi-agentic-lab",
           "Adoption kind: tool",
           "Capabilities: agent-workflows",
           "House skills: skill-extraction, repo-adoption, mine-execution",
           "Finding: README missing from the synced repository snapshot.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: New contributors and agents lack a clear entrypoint.",
-          "Health flag: missing-readme",
-          "Health flag: private"
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
         ]
       },
       {
         "kind": "testing",
         "title": "htdi-agentic-lab Test Plan",
         "suggestedPath": "docs/test-plan.md",
-        "body": "# Test Plan: KBLLR/htdi-agentic-lab\n\n## Available Commands\n- npm run dashboard:lint\n- npm run dashboard:build\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Health flag: missing-readme\n- Health flag: private",
+        "body": "# Test Plan: KBLLR/htdi-agentic-lab\n\n## Available Commands\n- npm run dashboard:lint\n- npm run dashboard:build\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: Repository appears stale based on last activity.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
         "evidence": [
           "Repository: KBLLR/htdi-agentic-lab",
           "Adoption kind: tool",
           "Capabilities: agent-workflows",
           "House skills: skill-extraction, repo-adoption, mine-execution",
           "Finding: README missing from the synced repository snapshot.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: New contributors and agents lack a clear entrypoint.",
-          "Health flag: missing-readme",
-          "Health flag: private"
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
         ]
       },
       {
         "kind": "action-item",
         "title": "htdi-agentic-lab Action Item Draft",
         "suggestedPath": "ops/action-item.md",
-        "body": "# Action Item Draft: KBLLR/htdi-agentic-lab\n\n## Recommended Actions\n- readme: Make htdi-agentic-lab README-ready\n- testing: Define verification for htdi-agentic-lab\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Health flag: missing-readme\n- Health flag: private\n- Action item: Make htdi-agentic-lab README-ready\n- Action item: Define verification for htdi-agentic-lab",
+        "body": "# Action Item Draft: KBLLR/htdi-agentic-lab\n\n## Recommended Actions\n- readme: Make htdi-agentic-lab README-ready\n- maintenance: Run a maintenance pass on htdi-agentic-lab\n- testing: Define verification for htdi-agentic-lab\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/htdi-agentic-lab\n- Adoption kind: tool\n- Capabilities: agent-workflows\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: Repository appears stale based on last activity.\n- Risk: New contributors and agents lack a clear entrypoint.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: missing-readme\n- Health flag: stale",
         "evidence": [
           "Repository: KBLLR/htdi-agentic-lab",
           "Adoption kind: tool",
           "Capabilities: agent-workflows",
           "House skills: skill-extraction, repo-adoption, mine-execution",
           "Finding: README missing from the synced repository snapshot.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: New contributors and agents lack a clear entrypoint.",
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
           "Health flag: missing-readme",
-          "Health flag: private",
-          "Action item: Make htdi-agentic-lab README-ready",
-          "Action item: Define verification for htdi-agentic-lab"
+          "Health flag: stale"
         ]
       }
     ],
@@ -6530,11 +6530,13 @@
       "Capabilities: agent-workflows",
       "House skills: skill-extraction, repo-adoption, mine-execution",
       "Finding: README missing from the synced repository snapshot.",
+      "Finding: Repository appears stale based on last activity.",
       "Risk: New contributors and agents lack a clear entrypoint.",
+      "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
       "Health flag: missing-readme",
+      "Health flag: stale",
       "Health flag: private",
-      "Action item: Make htdi-agentic-lab README-ready",
-      "Action item: Define verification for htdi-agentic-lab"
+      "Action item: Make htdi-agentic-lab README-ready"
     ],
     "recommendedActions": [
       "mlx-mission",
@@ -6542,8 +6544,10 @@
       "codex-mission",
       "claude-mission",
       "write-readme",
+      "maintenance-plan",
       "house-integration",
       "readme:vega-lab:readme:kbllr-htdi-agentic-lab",
+      "maintenance:vega-lab:maintenance:kbllr-htdi-agentic-lab",
       "testing:vega-lab:testing:kbllr-htdi-agentic-lab",
       "review-draft-only"
     ]
@@ -10109,7 +10113,7 @@
   },
   {
     "nwo": "KBLLR/oink-oink",
-    "generatedAt": "2026-11-27T23:00:07.000Z",
+    "generatedAt": "2026-11-30T20:01:39.000Z",
     "target": "mlx",
     "artifacts": [
       {
@@ -11325,92 +11329,94 @@
         "kind": "readme",
         "title": "secretsbank README Draft",
         "suggestedPath": "README.md",
-        "body": "# secretsbank\n\nsecretsbank needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: pip\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- Define a lint/test/build command before code edits.\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Risk: Maintenance work has no obvious verification command.",
+        "body": "# secretsbank\n\nsecretsbank needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: pip\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- Define a lint/test/build command before code edits.\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: Repository appears stale based on last activity.",
         "evidence": [
           "Repository: KBLLR/secretsbank",
           "Adoption kind: tool",
           "Capabilities: ml-ai",
           "House skills: repo-adoption, mine-execution",
           "Finding: No test/check/lint script detected from package metadata.",
-          "Risk: Maintenance work has no obvious verification command."
+          "Finding: Repository appears stale based on last activity."
         ]
       },
       {
         "kind": "agents",
         "title": "secretsbank AGENTS Draft",
         "suggestedPath": "AGENTS.md",
-        "body": "# secretsbank Agents\n\n## Product Truth\n- Repository: KBLLR/secretsbank\n- Vega Lab classification: tool\n- Active mission target: Local MLX\n\n## Operating Rules\n- Prefer wrapping the repo behind a narrow interface instead of spreading its assumptions across the house.\n- Review license status before adoption or redistribution work.\n- Prioritize README, maintenance, and execution readiness before broader ecosystem integration.\n\n## Commands\n- Add the smallest reliable verification command.\n\n## Agent Boundaries\n- Do not mutate deployment, secrets, or release configuration without explicit approval.\n- Prefer draft plans and reviewable diffs over broad automation.\n- Preserve existing product direction; use Vega Lab evidence before adding new abstractions.",
+        "body": "# secretsbank Agents\n\n## Product Truth\n- Repository: KBLLR/secretsbank\n- Vega Lab classification: tool\n- Active mission target: Local MLX\n\n## Operating Rules\n- Prefer wrapping the repo behind a narrow interface instead of spreading its assumptions across the house.\n- Review license status before adoption or redistribution work.\n- Validate maintenance risk and current ecosystem fit before committing to adoption.\n- Prioritize README, maintenance, and execution readiness before broader ecosystem integration.\n\n## Commands\n- Add the smallest reliable verification command.\n\n## Agent Boundaries\n- Do not mutate deployment, secrets, or release configuration without explicit approval.\n- Prefer draft plans and reviewable diffs over broad automation.\n- Preserve existing product direction; use Vega Lab evidence before adding new abstractions.",
         "evidence": [
           "Repository: KBLLR/secretsbank",
           "Adoption kind: tool",
           "Capabilities: ml-ai",
           "House skills: repo-adoption, mine-execution",
           "Finding: No test/check/lint script detected from package metadata.",
-          "Risk: Maintenance work has no obvious verification command."
+          "Finding: Repository appears stale based on last activity."
         ]
       },
       {
         "kind": "maintenance",
         "title": "secretsbank Maintenance Plan",
         "suggestedPath": "docs/maintenance-plan.md",
-        "body": "# Maintenance Plan: KBLLR/secretsbank\n\n## Current Signals\n- Health flag: private\n- No test/check/lint script detected from package metadata.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: house-integration\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Risk: Maintenance work has no obvious verification command.\n- Health flag: private\n- Action item: Define verification for secretsbank",
+        "body": "# Maintenance Plan: KBLLR/secretsbank\n\n## Current Signals\n- Health flag: stale\n- Health flag: private\n- No test/check/lint script detected from package metadata.\n- Repository appears stale based on last activity.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: maintenance-plan\n- Vega Lab action: house-integration\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: Repository appears stale based on last activity.\n- Risk: Maintenance work has no obvious verification command.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
         "evidence": [
           "Repository: KBLLR/secretsbank",
           "Adoption kind: tool",
           "Capabilities: ml-ai",
           "House skills: repo-adoption, mine-execution",
           "Finding: No test/check/lint script detected from package metadata.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: Maintenance work has no obvious verification command.",
-          "Health flag: private",
-          "Action item: Define verification for secretsbank"
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
         ]
       },
       {
         "kind": "deployment",
         "title": "secretsbank Deployment Plan",
         "suggestedPath": "docs/deployment-plan.md",
-        "body": "# Deployment Plan: KBLLR/secretsbank\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Risk: Maintenance work has no obvious verification command.\n- Health flag: private\n- Action item: Define verification for secretsbank",
+        "body": "# Deployment Plan: KBLLR/secretsbank\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: Repository appears stale based on last activity.\n- Risk: Maintenance work has no obvious verification command.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
         "evidence": [
           "Repository: KBLLR/secretsbank",
           "Adoption kind: tool",
           "Capabilities: ml-ai",
           "House skills: repo-adoption, mine-execution",
           "Finding: No test/check/lint script detected from package metadata.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: Maintenance work has no obvious verification command.",
-          "Health flag: private",
-          "Action item: Define verification for secretsbank"
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
         ]
       },
       {
         "kind": "testing",
         "title": "secretsbank Test Plan",
         "suggestedPath": "docs/test-plan.md",
-        "body": "# Test Plan: KBLLR/secretsbank\n\n## Available Commands\n- No test/check/build script detected from synced package metadata.\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Risk: Maintenance work has no obvious verification command.\n- Health flag: private\n- Action item: Define verification for secretsbank",
+        "body": "# Test Plan: KBLLR/secretsbank\n\n## Available Commands\n- No test/check/build script detected from synced package metadata.\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: Repository appears stale based on last activity.\n- Risk: Maintenance work has no obvious verification command.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
         "evidence": [
           "Repository: KBLLR/secretsbank",
           "Adoption kind: tool",
           "Capabilities: ml-ai",
           "House skills: repo-adoption, mine-execution",
           "Finding: No test/check/lint script detected from package metadata.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: Maintenance work has no obvious verification command.",
-          "Health flag: private",
-          "Action item: Define verification for secretsbank"
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
         ]
       },
       {
         "kind": "action-item",
         "title": "secretsbank Action Item Draft",
         "suggestedPath": "ops/action-item.md",
-        "body": "# Action Item Draft: KBLLR/secretsbank\n\n## Recommended Actions\n- testing: Define verification for secretsbank\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Risk: Maintenance work has no obvious verification command.\n- Health flag: private\n- Action item: Define verification for secretsbank",
+        "body": "# Action Item Draft: KBLLR/secretsbank\n\n## Recommended Actions\n- maintenance: Run a maintenance pass on secretsbank\n- testing: Define verification for secretsbank\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/secretsbank\n- Adoption kind: tool\n- Capabilities: ml-ai\n- House skills: repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: Repository appears stale based on last activity.\n- Risk: Maintenance work has no obvious verification command.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale\n- Health flag: private",
         "evidence": [
           "Repository: KBLLR/secretsbank",
           "Adoption kind: tool",
           "Capabilities: ml-ai",
           "House skills: repo-adoption, mine-execution",
           "Finding: No test/check/lint script detected from package metadata.",
+          "Finding: Repository appears stale based on last activity.",
           "Risk: Maintenance work has no obvious verification command.",
-          "Health flag: private",
-          "Action item: Define verification for secretsbank"
+          "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
+          "Health flag: stale",
+          "Health flag: private"
         ]
       }
     ],
@@ -11420,8 +11426,12 @@
       "Capabilities: ml-ai",
       "House skills: repo-adoption, mine-execution",
       "Finding: No test/check/lint script detected from package metadata.",
+      "Finding: Repository appears stale based on last activity.",
       "Risk: Maintenance work has no obvious verification command.",
+      "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
+      "Health flag: stale",
       "Health flag: private",
+      "Action item: Run a maintenance pass on secretsbank",
       "Action item: Define verification for secretsbank"
     ],
     "recommendedActions": [
@@ -11429,7 +11439,9 @@
       "ops-kit",
       "codex-mission",
       "claude-mission",
+      "maintenance-plan",
       "house-integration",
+      "maintenance:vega-lab:maintenance:kbllr-secretsbank",
       "testing:vega-lab:testing:kbllr-secretsbank",
       "review-draft-only"
     ]
@@ -11443,14 +11455,14 @@
         "kind": "readme",
         "title": "Shap-e_Img-to-3D_google_collab README Draft",
         "suggestedPath": "README.md",
-        "body": "# Shap-e_Img-to-3D_google_collab\n\nShap-e_Img-to-3D_google_collab needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: ignore\n- Capabilities: none\n- House skills: mine-execution\n\n## Local Setup\n- Package managers: none\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- Define a lint/test/build command before code edits.\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
+        "body": "# Shap-e_Img-to-3D_google_collab\n\nShap-e_Img-to-3D_google_collab needs a concise purpose statement before broader core-x adoption.\n\n## Vega Lab Fit\n- Classification: ignore\n- Capabilities: none\n- House skills: mine-execution\n\n## Local Setup\n- Package managers: none\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- Define a lint/test/build command before code edits.\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: README status is unknown.\n- Finding: Repository appears stale based on last activity.",
         "evidence": [
           "Repository: KBLLR/Shap-e_Img-to-3D_google_collab",
           "Adoption kind: ignore",
           "Capabilities: none",
           "House skills: mine-execution",
-          "Finding: Repository appears stale based on last activity.",
-          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
+          "Finding: README status is unknown.",
+          "Finding: Repository appears stale based on last activity."
         ]
       },
       {
@@ -11463,68 +11475,69 @@
           "Adoption kind: ignore",
           "Capabilities: none",
           "House skills: mine-execution",
-          "Finding: Repository appears stale based on last activity.",
-          "Risk: Dependencies, build targets, or deployment assumptions may be outdated."
+          "Finding: README status is unknown.",
+          "Finding: Repository appears stale based on last activity."
         ]
       },
       {
         "kind": "maintenance",
         "title": "Shap-e_Img-to-3D_google_collab Maintenance Plan",
         "suggestedPath": "docs/maintenance-plan.md",
-        "body": "# Maintenance Plan: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Current Signals\n- Health flag: stale\n- Repository appears stale based on last activity.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: maintenance-plan\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale\n- Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab",
+        "body": "# Maintenance Plan: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Current Signals\n- Health flag: stale\n- README status is unknown.\n- Repository appears stale based on last activity.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: maintenance-plan\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: README status is unknown.\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale",
         "evidence": [
           "Repository: KBLLR/Shap-e_Img-to-3D_google_collab",
           "Adoption kind: ignore",
           "Capabilities: none",
           "House skills: mine-execution",
+          "Finding: README status is unknown.",
           "Finding: Repository appears stale based on last activity.",
           "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
-          "Health flag: stale",
-          "Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab"
+          "Health flag: stale"
         ]
       },
       {
         "kind": "deployment",
         "title": "Shap-e_Img-to-3D_google_collab Deployment Plan",
         "suggestedPath": "docs/deployment-plan.md",
-        "body": "# Deployment Plan: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale\n- Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab",
+        "body": "# Deployment Plan: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: README status is unknown.\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale",
         "evidence": [
           "Repository: KBLLR/Shap-e_Img-to-3D_google_collab",
           "Adoption kind: ignore",
           "Capabilities: none",
           "House skills: mine-execution",
+          "Finding: README status is unknown.",
           "Finding: Repository appears stale based on last activity.",
           "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
-          "Health flag: stale",
-          "Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab"
+          "Health flag: stale"
         ]
       },
       {
         "kind": "testing",
         "title": "Shap-e_Img-to-3D_google_collab Test Plan",
         "suggestedPath": "docs/test-plan.md",
-        "body": "# Test Plan: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Available Commands\n- No test/check/build script detected from synced package metadata.\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale\n- Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab",
+        "body": "# Test Plan: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Available Commands\n- No test/check/build script detected from synced package metadata.\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: README status is unknown.\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale",
         "evidence": [
           "Repository: KBLLR/Shap-e_Img-to-3D_google_collab",
           "Adoption kind: ignore",
           "Capabilities: none",
           "House skills: mine-execution",
+          "Finding: README status is unknown.",
           "Finding: Repository appears stale based on last activity.",
           "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
-          "Health flag: stale",
-          "Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab"
+          "Health flag: stale"
         ]
       },
       {
         "kind": "action-item",
         "title": "Shap-e_Img-to-3D_google_collab Action Item Draft",
         "suggestedPath": "ops/action-item.md",
-        "body": "# Action Item Draft: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Recommended Actions\n- maintenance: Run a maintenance pass on Shap-e_Img-to-3D_google_collab\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale\n- Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab",
+        "body": "# Action Item Draft: KBLLR/Shap-e_Img-to-3D_google_collab\n\n## Recommended Actions\n- maintenance: Run a maintenance pass on Shap-e_Img-to-3D_google_collab\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/Shap-e_Img-to-3D_google_collab\n- Adoption kind: ignore\n- Capabilities: none\n- House skills: mine-execution\n- Finding: README status is unknown.\n- Finding: Repository appears stale based on last activity.\n- Risk: Dependencies, build targets, or deployment assumptions may be outdated.\n- Health flag: stale\n- Action item: Run a maintenance pass on Shap-e_Img-to-3D_google_collab",
         "evidence": [
           "Repository: KBLLR/Shap-e_Img-to-3D_google_collab",
           "Adoption kind: ignore",
           "Capabilities: none",
           "House skills: mine-execution",
+          "Finding: README status is unknown.",
           "Finding: Repository appears stale based on last activity.",
           "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
           "Health flag: stale",
@@ -11537,6 +11550,7 @@
       "Adoption kind: ignore",
       "Capabilities: none",
       "House skills: mine-execution",
+      "Finding: README status is unknown.",
       "Finding: Repository appears stale based on last activity.",
       "Risk: Dependencies, build targets, or deployment assumptions may be outdated.",
       "Health flag: stale",
@@ -14285,7 +14299,7 @@
   },
   {
     "nwo": "KBLLR/vega-lab",
-    "generatedAt": "2026-11-29T05:53:12.000Z",
+    "generatedAt": "2026-11-30T06:25:48.000Z",
     "target": "mlx",
     "artifacts": [
       {

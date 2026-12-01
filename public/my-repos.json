@@ -1,5 +1,62 @@
 [
   {
+    "name": "audio-lab",
+    "description": "Core-X Audio Lab house: transcription, diarisation, dubbing, and local audio workflows",
+    "author": "KBLLR",
+    "stars": 0,
+    "url": "https://github.com/KBLLR/audio-lab",
+    "date": "6/22/2026",
+    "languages": [
+      {
+        "language": "Swift",
+        "percentage": "100%"
+      }
+    ],
+    "topics": [
+      "audio",
+      "core-x",
+      "kbllr-lab",
+      "local-first",
+      "vite"
+    ],
+    "primary_language": "Swift",
+    "license": "None",
+    "forks": 0,
+    "open_issues": 0,
+    "last_updated": "12/1/2026",
+    "last_updated_at": "2026-12-01T03:20:17Z",
+    "created_at": "2026-06-22T14:51:52Z",
+    "private": true,
+    "has_readme": false,
+    "is_owner": true,
+    "is_fork": false,
+    "key_files": {
+      "packageJson": {
+        "scripts": {
+          "dev": "vite",
+          "build": "vite build",
+          "preview": "vite preview",
+          "publish:warehouse": "node ../../scripts/publish-house-assets.mjs --house audio-lab",
+          "publish:warehouse:dry": "node ../../scripts/publish-house-assets.mjs --house audio-lab --dry-run"
+        },
+        "dependencies": {
+          "jszip": "^3.10.1",
+          "lit": "^3.3.0",
+          "rightorchestrator": "^1.0.2"
+        },
+        "devDependencies": {
+          "vite": "^7.0.0"
+        }
+      },
+      "packageManagers": [
+        "npm",
+        "npm-lock"
+      ],
+      "workflows": [],
+      "deploymentConfigs": []
+    }
+  },
+  {
     "name": "spatial-lab",
     "description": "Spatial Lab native Core-X house fixture pilot",
     "author": "KBLLR",
@@ -1007,8 +1064,8 @@
     "license": "None",
     "forks": 0,
     "open_issues": 1,
-    "last_updated": "11/27/2026",
-    "last_updated_at": "2026-11-27T23:00:07Z",
+    "last_updated": "11/30/2026",
+    "last_updated_at": "2026-11-30T20:01:39Z",
     "created_at": "2026-10-18T16:47:00Z",
     "private": true,
     "has_readme": true,
@@ -1883,8 +1940,8 @@
     "license": "None",
     "forks": 0,
     "open_issues": 0,
-    "last_updated": "11/29/2026",
-    "last_updated_at": "2026-11-29T05:53:12Z",
+    "last_updated": "11/30/2026",
+    "last_updated_at": "2026-11-30T06:25:48Z",
     "created_at": "2023-12-23T23:09:43Z",
     "private": false,
     "has_readme": true,
@@ -1991,8 +2048,8 @@
     "license": "None",
     "forks": 1,
     "open_issues": 0,
-    "last_updated": "11/29/2026",
-    "last_updated_at": "2026-11-29T17:43:44Z",
+    "last_updated": "12/1/2026",
+    "last_updated_at": "2026-12-01T10:53:57Z",
     "created_at": "2025-12-24T02:03:52Z",
     "private": false,
     "has_readme": true,
@@ -2010,11 +2067,12 @@
           "typecheck": "tsc --noEmit",
           "test:modernization": "node packages/tests/modernization-contract.mjs",
           "test:launcher": "playwright test packages/tests/playwright/launcher.spec.mjs --config playwright.config.mjs",
-          "test:gemma": "playwright test packages/tests/playwright/gemma-avatar.spec.mjs --config playwright.config.mjs",
+          "test:gemma": "playwright test packages/tests/playwright/gemma-avatar.spec.mjs packages/tests/playwright/speech-gateway.spec.mjs --config playwright.config.mjs",
+          "test:speech-stage": "playwright test packages/tests/playwright/speech-stage.spec.mjs --config playwright.config.mjs",
           "test:openresponses": "playwright test packages/tests/playwright/openresponses.spec.mjs --config playwright.config.mjs",
-          "test:cases": "playwright test packages/tests/playwright/cases.spec.mjs --config playwright.config.mjs",
+          "test:cases": "playwright test packages/tests/playwright/cases.spec.mjs packages/tests/playwright/stage-director.spec.mjs --config playwright.config.mjs",
           "test:performance": "playwright test packages/tests/playwright/performance-engine.spec.mjs --config playwright.config.mjs",
-          "test:browser": "npm run test:launcher && npm run test:gemma && npm run test:openresponses && npm run test:cases && npm run test:performance",
+          "test:browser": "npm run test:launcher && npm run test:gemma && npm run test:speech-stage && npm run test:openresponses && npm run test:cases && npm run test:performance",
           "benchmark:gemma": "node scripts/benchmark-gemma-avatar.mjs",
           "verify": "npm run typecheck && npm run test:modernization && npm run build",
           "preview": "vite preview",
@@ -2453,63 +2511,6 @@
     }
   },
   {
-    "name": "audio-lab",
-    "description": "Core-X Audio Lab house: transcription, diarisation, dubbing, and local audio workflows",
-    "author": "KBLLR",
-    "stars": 0,
-    "url": "https://github.com/KBLLR/audio-lab",
-    "date": "6/22/2026",
-    "languages": [
-      {
-        "language": "JavaScript",
-        "percentage": "100%"
-      }
-    ],
-    "topics": [
-      "audio",
-      "core-x",
-      "kbllr-lab",
-      "local-first",
-      "vite"
-    ],
-    "primary_language": "JavaScript",
-    "license": "None",
-    "forks": 0,
-    "open_issues": 1,
-    "last_updated": "11/26/2026",
-    "last_updated_at": "2026-11-26T03:23:54Z",
-    "created_at": "2026-06-22T14:51:52Z",
-    "private": true,
-    "has_readme": false,
-    "is_owner": true,
-    "is_fork": false,
-    "key_files": {
-      "packageJson": {
-        "scripts": {
-          "dev": "vite",
-          "build": "vite build",
-          "preview": "vite preview",
-          "publish:warehouse": "node ../../scripts/publish-house-assets.mjs --house audio-lab",
-          "publish:warehouse:dry": "node ../../scripts/publish-house-assets.mjs --house audio-lab --dry-run"
-        },
-        "dependencies": {
-          "jszip": "^3.10.1",
-          "lit": "^3.3.0",
-          "rightorchestrator": "^1.0.2"
-        },
-        "devDependencies": {
-          "vite": "^7.0.0"
-        }
-      },
-      "packageManagers": [
-        "npm",
-        "npm-lock"
-      ],
-      "workflows": [],
-      "deploymentConfigs": []
-    }
-  },
-  {
     "name": "mflux-service",
     "description": "No description",
     "author": "KBLLR",
@@ -2825,8 +2826,8 @@
     "license": "None",
     "forks": 0,
     "open_issues": 1,
-    "last_updated": "11/29/2026",
-    "last_updated_at": "2026-11-29T11:42:19Z",
+    "last_updated": "12/1/2026",
+    "last_updated_at": "2026-12-01T10:50:14Z",
     "created_at": "2026-02-09T19:25:05Z",
     "private": true,
     "has_readme": false,
@@ -5907,7 +5908,7 @@
     "last_updated_at": "2023-05-13T19:43:02Z",
     "created_at": "2023-05-13T16:53:31Z",
     "private": false,
-    "has_readme": true,
+    "has_readme": null,
     "is_owner": true,
     "is_fork": false,
     "key_files": {
