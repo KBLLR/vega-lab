@@ -1,5 +1,41 @@
 [
   {
+    "nwo": "KBLLR/core-x",
+    "name": "core-x",
+    "author": "KBLLR",
+    "visibility": "private",
+    "hasReadme": false,
+    "updatedAt": "2026-12-02T12:32:07.000Z",
+    "healthFlags": [
+      "missing-readme",
+      "private"
+    ],
+    "recommendedActions": [
+      "mlx-mission",
+      "ops-kit",
+      "codex-mission",
+      "claude-mission",
+      "write-readme",
+      "house-integration"
+    ]
+  },
+  {
+    "nwo": "KBLLR/vega-lab",
+    "name": "vega-lab",
+    "author": "KBLLR",
+    "visibility": "public",
+    "hasReadme": true,
+    "updatedAt": "2026-12-01T14:32:48.000Z",
+    "healthFlags": [],
+    "recommendedActions": [
+      "mlx-mission",
+      "ops-kit",
+      "codex-mission",
+      "claude-mission",
+      "house-integration"
+    ]
+  },
+  {
     "nwo": "KBLLR/Avatars-Lab",
     "name": "Avatars-Lab",
     "author": "KBLLR",
@@ -12,26 +48,6 @@
       "ops-kit",
       "codex-mission",
       "claude-mission",
-      "house-integration"
-    ]
-  },
-  {
-    "nwo": "KBLLR/core-x",
-    "name": "core-x",
-    "author": "KBLLR",
-    "visibility": "private",
-    "hasReadme": false,
-    "updatedAt": "2026-12-01T10:50:14.000Z",
-    "healthFlags": [
-      "missing-readme",
-      "private"
-    ],
-    "recommendedActions": [
-      "mlx-mission",
-      "ops-kit",
-      "codex-mission",
-      "claude-mission",
-      "write-readme",
       "house-integration"
     ]
   },
@@ -65,22 +81,6 @@
     "healthFlags": [
       "private"
     ],
-    "recommendedActions": [
-      "mlx-mission",
-      "ops-kit",
-      "codex-mission",
-      "claude-mission",
-      "house-integration"
-    ]
-  },
-  {
-    "nwo": "KBLLR/vega-lab",
-    "name": "vega-lab",
-    "author": "KBLLR",
-    "visibility": "public",
-    "hasReadme": true,
-    "updatedAt": "2026-11-30T06:25:48.000Z",
-    "healthFlags": [],
     "recommendedActions": [
       "mlx-mission",
       "ops-kit",
@@ -1784,7 +1784,7 @@
     "name": "Shap-e_Img-to-3D_google_collab",
     "author": "KBLLR",
     "visibility": "public",
-    "hasReadme": null,
+    "hasReadme": true,
     "updatedAt": "2023-05-13T19:43:02.000Z",
     "healthFlags": [
       "stale"
