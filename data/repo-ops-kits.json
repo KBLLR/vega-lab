@@ -2576,21 +2576,21 @@
   },
   {
     "nwo": "KBLLR/core-x",
-    "generatedAt": "2026-12-07T04:47:57.000Z",
+    "generatedAt": "2026-12-08T09:01:11.000Z",
     "target": "mlx",
     "artifacts": [
       {
         "kind": "readme",
         "title": "core-x README Draft",
         "suggestedPath": "README.md",
-        "body": "# core-x\n\nCore-X: Clean architecture backbone for the KBLLR AI ecosystem\n\n## Vega Lab Fit\n- Classification: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: pip\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- Define a lint/test/build command before code edits.\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.",
+        "body": "# core-x\n\nCore-X: Clean architecture backbone for the KBLLR AI ecosystem\n\n## Vega Lab Fit\n- Classification: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n\n## Local Setup\n- Package managers: pip\n- Document install, dev, build, and verification commands before broad reuse.\n- Keep runtime assumptions explicit; prefer local MLX/OpenResponses for model-assisted work.\n\n## Verification\n- Define a lint/test/build command before code edits.\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.",
         "evidence": [
           "Repository: KBLLR/core-x",
           "Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem",
           "Adoption kind: house",
           "Capabilities: agent-workflows, ml-ai",
           "House skills: skill-extraction, repo-adoption, mine-execution",
-          "Finding: README missing from the synced repository snapshot."
+          "Finding: No test/check/lint script detected from package metadata."
         ]
       },
       {
@@ -2604,73 +2604,73 @@
           "Adoption kind: house",
           "Capabilities: agent-workflows, ml-ai",
           "House skills: skill-extraction, repo-adoption, mine-execution",
-          "Finding: README missing from the synced repository snapshot."
+          "Finding: No test/check/lint script detected from package metadata."
         ]
       },
       {
         "kind": "maintenance",
         "title": "core-x Maintenance Plan",
         "suggestedPath": "docs/maintenance-plan.md",
-        "body": "# Maintenance Plan: KBLLR/core-x\n\n## Current Signals\n- Health flag: missing-readme\n- Health flag: private\n- README missing from the synced repository snapshot.\n- No test/check/lint script detected from package metadata.\n- No build script detected from package metadata.\n- No workflow or deployment config detected in synced key files.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: write-readme\n- Vega Lab action: house-integration\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.",
+        "body": "# Maintenance Plan: KBLLR/core-x\n\n## Current Signals\n- Health flag: private\n- No test/check/lint script detected from package metadata.\n- No build script detected from package metadata.\n- No workflow or deployment config detected in synced key files.\n\n## Recommended Pass\n- Confirm install path and package manager.\n- Run available verification commands before editing.\n- Patch stale docs, commands, and workflow assumptions first.\n- Open the smallest useful PR only after human approval.\n- Vega Lab action: mlx-mission\n- Vega Lab action: ops-kit\n- Vega Lab action: codex-mission\n- Vega Lab action: claude-mission\n- Vega Lab action: house-integration\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.\n- Finding: No workflow or deployment config detected in synced key files.",
         "evidence": [
           "Repository: KBLLR/core-x",
           "Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem",
           "Adoption kind: house",
           "Capabilities: agent-workflows, ml-ai",
           "House skills: skill-extraction, repo-adoption, mine-execution",
-          "Finding: README missing from the synced repository snapshot.",
           "Finding: No test/check/lint script detected from package metadata.",
-          "Finding: No build script detected from package metadata."
+          "Finding: No build script detected from package metadata.",
+          "Finding: No workflow or deployment config detected in synced key files."
         ]
       },
       {
         "kind": "deployment",
         "title": "core-x Deployment Plan",
         "suggestedPath": "docs/deployment-plan.md",
-        "body": "# Deployment Plan: KBLLR/core-x\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.",
+        "body": "# Deployment Plan: KBLLR/core-x\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.\n- Finding: No workflow or deployment config detected in synced key files.",
         "evidence": [
           "Repository: KBLLR/core-x",
           "Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem",
           "Adoption kind: house",
           "Capabilities: agent-workflows, ml-ai",
           "House skills: skill-extraction, repo-adoption, mine-execution",
-          "Finding: README missing from the synced repository snapshot.",
           "Finding: No test/check/lint script detected from package metadata.",
-          "Finding: No build script detected from package metadata."
+          "Finding: No build script detected from package metadata.",
+          "Finding: No workflow or deployment config detected in synced key files."
         ]
       },
       {
         "kind": "testing",
         "title": "core-x Test Plan",
         "suggestedPath": "docs/test-plan.md",
-        "body": "# Test Plan: KBLLR/core-x\n\n## Available Commands\n- No test/check/build script detected from synced package metadata.\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.",
+        "body": "# Test Plan: KBLLR/core-x\n\n## Available Commands\n- No test/check/build script detected from synced package metadata.\n\n## Minimum Verification Contract\n- Document one install command.\n- Document one fast smoke command.\n- Document one release/build command when deployable.\n- If no commands exist, create a tracked issue or action item before implementation work.\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.\n- Finding: No workflow or deployment config detected in synced key files.",
         "evidence": [
           "Repository: KBLLR/core-x",
           "Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem",
           "Adoption kind: house",
           "Capabilities: agent-workflows, ml-ai",
           "House skills: skill-extraction, repo-adoption, mine-execution",
-          "Finding: README missing from the synced repository snapshot.",
           "Finding: No test/check/lint script detected from package metadata.",
-          "Finding: No build script detected from package metadata."
+          "Finding: No build script detected from package metadata.",
+          "Finding: No workflow or deployment config detected in synced key files."
         ]
       },
       {
         "kind": "action-item",
         "title": "core-x Action Item Draft",
         "suggestedPath": "ops/action-item.md",
-        "body": "# Action Item Draft: KBLLR/core-x\n\n## Recommended Actions\n- readme: Make core-x README-ready\n- deployment: Clarify deployment readiness for core-x\n- testing: Define verification for core-x\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.\n- Finding: No workflow or deployment config detected in synced key files.\n- Risk: New contributors and agents lack a clear entrypoint.",
+        "body": "# Action Item Draft: KBLLR/core-x\n\n## Recommended Actions\n- readme: Make core-x README-ready\n- deployment: Clarify deployment readiness for core-x\n- testing: Define verification for core-x\n\n## Mission Target\n- Local MLX\n\n## Evidence\n- Repository: KBLLR/core-x\n- Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem\n- Adoption kind: house\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: No test/check/lint script detected from package metadata.\n- Finding: No build script detected from package metadata.\n- Finding: No workflow or deployment config detected in synced key files.\n- Risk: Maintenance work has no obvious verification command.\n- Risk: Deployment readiness is unclear.",
         "evidence": [
           "Repository: KBLLR/core-x",
           "Description: Core-X: Clean architecture backbone for the KBLLR AI ecosystem",
           "Adoption kind: house",
           "Capabilities: agent-workflows, ml-ai",
           "House skills: skill-extraction, repo-adoption, mine-execution",
-          "Finding: README missing from the synced repository snapshot.",
           "Finding: No test/check/lint script detected from package metadata.",
           "Finding: No build script detected from package metadata.",
           "Finding: No workflow or deployment config detected in synced key files.",
-          "Risk: New contributors and agents lack a clear entrypoint."
+          "Risk: Maintenance work has no obvious verification command.",
+          "Risk: Deployment readiness is unclear."
         ]
       }
     ],
@@ -2680,20 +2680,19 @@
       "Adoption kind: house",
       "Capabilities: agent-workflows, ml-ai",
       "House skills: skill-extraction, repo-adoption, mine-execution",
-      "Finding: README missing from the synced repository snapshot.",
       "Finding: No test/check/lint script detected from package metadata.",
       "Finding: No build script detected from package metadata.",
       "Finding: No workflow or deployment config detected in synced key files.",
-      "Risk: New contributors and agents lack a clear entrypoint.",
       "Risk: Maintenance work has no obvious verification command.",
-      "Risk: Deployment readiness is unclear."
+      "Risk: Deployment readiness is unclear.",
+      "Health flag: private",
+      "Action item: Make core-x README-ready"
     ],
     "recommendedActions": [
       "mlx-mission",
       "ops-kit",
       "codex-mission",
       "claude-mission",
-      "write-readme",
       "house-integration",
       "readme:vega-lab:readme:kbllr-core-x",
       "deployment:vega-lab:deployment:kbllr-core-x",
@@ -2703,7 +2702,7 @@
   },
   {
     "nwo": "KBLLR/core-x-design-system",
-    "generatedAt": "2026-11-22T20:52:21.000Z",
+    "generatedAt": "2026-12-07T22:28:19.000Z",
     "target": "mlx",
     "artifacts": [
       {
@@ -14297,7 +14296,7 @@
   },
   {
     "nwo": "KBLLR/vega-lab",
-    "generatedAt": "2026-12-06T06:05:46.000Z",
+    "generatedAt": "2026-12-07T06:28:25.000Z",
     "target": "mlx",
     "artifacts": [
       {

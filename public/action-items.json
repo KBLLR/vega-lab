@@ -469,11 +469,11 @@
     "title": "Clarify deployment readiness for core-x",
     "summary": "Vega Lab could not detect workflow or deployment configuration from synced key files.",
     "evidence": [
-      "README missing from the synced repository snapshot.",
       "No test/check/lint script detected from package metadata.",
       "No build script detected from package metadata.",
       "No workflow or deployment config detected in synced key files.",
-      "New contributors and agents lack a clear entrypoint."
+      "Maintenance work has no obvious verification command.",
+      "Deployment readiness is unclear."
     ],
     "linkedSkills": [
       "skill-extraction",
@@ -1454,11 +1454,11 @@
     "title": "Define verification for core-x",
     "summary": "Package metadata does not expose an obvious test, check, or lint command.",
     "evidence": [
-      "README missing from the synced repository snapshot.",
       "No test/check/lint script detected from package metadata.",
       "No build script detected from package metadata.",
       "No workflow or deployment config detected in synced key files.",
-      "New contributors and agents lack a clear entrypoint."
+      "Maintenance work has no obvious verification command.",
+      "Deployment readiness is unclear."
     ],
     "linkedSkills": [
       "skill-extraction",
