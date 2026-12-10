@@ -285,7 +285,7 @@
   },
   {
     "nwo": "KBLLR/Avatars-Lab",
-    "inspectedAt": "2026-12-09T05:07:01.000Z",
+    "inspectedAt": "2026-12-10T11:32:08.000Z",
     "files": {
       "hasReadme": true,
       "packageManagers": [
@@ -571,30 +571,30 @@
   },
   {
     "nwo": "KBLLR/core-x",
-    "inspectedAt": "2026-12-09T08:12:20.000Z",
+    "inspectedAt": "2026-12-10T12:33:05.000Z",
     "files": {
       "hasReadme": true,
       "packageManagers": [
         "pip"
       ],
-      "workflows": [],
+      "workflows": [
+        "corexkit-swift.yml"
+      ],
       "deploymentConfigs": [],
       "testScripts": [],
       "buildScripts": []
     },
     "findings": [
       "No test/check/lint script detected from package metadata.",
-      "No build script detected from package metadata.",
-      "No workflow or deployment config detected in synced key files."
+      "No build script detected from package metadata."
     ],
     "risks": [
-      "Maintenance work has no obvious verification command.",
-      "Deployment readiness is unclear."
+      "Maintenance work has no obvious verification command."
     ]
   },
   {
     "nwo": "KBLLR/core-x-design-system",
-    "inspectedAt": "2026-12-09T08:11:59.000Z",
+    "inspectedAt": "2026-12-09T15:13:30.000Z",
     "files": {
       "hasReadme": true,
       "packageManagers": [
@@ -2915,7 +2915,7 @@
   },
   {
     "nwo": "KBLLR/vega-lab",
-    "inspectedAt": "2026-12-08T10:06:23.000Z",
+    "inspectedAt": "2026-12-09T09:55:20.000Z",
     "files": {
       "hasReadme": true,
       "packageManagers": [
