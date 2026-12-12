@@ -1237,7 +1237,7 @@
   },
   {
     "nwo": "KBLLR/Avatars-Lab",
-    "generatedAt": "2026-12-11T06:42:19.000Z",
+    "generatedAt": "2026-12-12T03:06:48.000Z",
     "target": "mlx",
     "artifacts": [
       {
@@ -2576,7 +2576,7 @@
   },
   {
     "nwo": "KBLLR/core-x",
-    "generatedAt": "2026-12-11T10:24:29.000Z",
+    "generatedAt": "2026-12-12T01:48:41.000Z",
     "target": "mlx",
     "artifacts": [
       {
@@ -2951,7 +2951,7 @@
   },
   {
     "nwo": "KBLLR/corex-chat-mac",
-    "generatedAt": "2026-12-11T10:34:18.000Z",
+    "generatedAt": "2026-12-12T02:34:51.000Z",
     "target": "mlx",
     "artifacts": [
       {
@@ -3002,7 +3002,7 @@
         "kind": "deployment",
         "title": "corex-chat-mac Deployment Plan",
         "suggestedPath": "docs/deployment-plan.md",
-        "body": "# Deployment Plan: KBLLR/corex-chat-mac\n\n## Known Deployment Evidence\n- No workflow or deployment config detected in synced key files.\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/corex-chat-mac\n- Description: Core-X native macOS chat and mission observation client\n- Adoption kind: tool\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: No test/check/lint script detected from package metadata.\n- Risk: New contributors and agents lack a clear entrypoint.",
+        "body": "# Deployment Plan: KBLLR/corex-chat-mac\n\n## Known Deployment Evidence\n- Workflow: ci.yml\n\n## Draft Checks\n- Identify expected host and runtime.\n- Document build command, output directory, and required environment variables.\n- Verify preview URL and production URL checks.\n- Keep deploy authority manual; Vega Lab drafts plans and inbox items only.\n\n## Evidence\n- Repository: KBLLR/corex-chat-mac\n- Description: Core-X native macOS chat and mission observation client\n- Adoption kind: tool\n- Capabilities: agent-workflows, ml-ai\n- House skills: skill-extraction, repo-adoption, mine-execution\n- Finding: README missing from the synced repository snapshot.\n- Finding: No test/check/lint script detected from package metadata.\n- Risk: New contributors and agents lack a clear entrypoint.",
         "evidence": [
           "Repository: KBLLR/corex-chat-mac",
           "Description: Core-X native macOS chat and mission observation client",
@@ -14296,7 +14296,7 @@
   },
   {
     "nwo": "KBLLR/vega-lab",
-    "generatedAt": "2026-12-10T13:16:13.000Z",
+    "generatedAt": "2026-12-11T13:58:02.000Z",
     "target": "mlx",
     "artifacts": [
       {
